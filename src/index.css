@@ -114,9 +114,10 @@ header .bar {
 .brand span {
   color: var(--bright);
 }
-.brand span:first-child {
-  font: 700 41px/1 Arial;
-  margin: -5px 9px 0 0;
+.brand img {
+  width: 1.14em;
+  height: 1.14em;
+  margin: -0.13em 0.26em 0 0;
 }
 nav {
   gap: 40px;
@@ -455,10 +456,7 @@ form span a {
   .brand {
     font-size: 26px;
   }
-  .brand span:first-child {
-    font-size: 32px;
-    margin-right: 5px;
-  }
+
   .bar .actions {
     gap: 2px;
   }

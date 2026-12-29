@@ -41,7 +41,8 @@ const services = [
 function Mark() {
   return (
     <a href="#top" className="brand">
-      <span aria-hidden="true">✳</span>Anamika<span>.</span>
+      <img alt="" src="./am.svg" width="38" height="38" />
+      Anamika<span>.</span>
     </a>
   );
 }
