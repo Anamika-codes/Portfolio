@@ -1,2 +1,24 @@
-# Portfolio
-Personal portfolio website showcasing my projects, technical skills, achievements, and journey as a Computer Science Engineering student. Built to highlight my work in software development, AI/ML, and web development, along with my experience in hackathons, research, and open-source contributions.
+# Anamika Mukherjee · Freelance full-stack developer
+
+[Visit the portfolio](https://anamika-codes.github.io/Portfolio/) · [Discuss a project](mailto:anamikamukh11@gmail.com)
+
+I build online stores, booking systems and custom web apps for small businesses and founders. The portfolio includes Luma Studio, Kestrel, ColdCraft AI and GlowLang Core.
+
+## Run locally
+
+Use Node.js 22 or 24 and npm.
+
+```sh
+npm ci
+npm run dev
+```
+
+Run `npm run build` to create the static site in `dist/`. Use `npm run preview` to check the production build locally.
+
+## Site details
+
+- React and Vite serve a responsive page with light and dark themes.
+- The browser illustration lives in `src/components/StudioArt.jsx`. Original portrait assets stay outside the deployed site.
+- The contact form uses FormSubmit. The recipient may need to activate the endpoint before the first enquiry can arrive. Direct email is also available.
+- Vercel builds the main branch. The public GitHub Pages site serves a separate snapshot on the `gh-pages` branch. Refresh that branch with the built files after changes.
+
