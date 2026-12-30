@@ -169,6 +169,37 @@ function Work() {
       <h2>
         Selected <em>work.</em>
       </h2>
+      <article className="crm-preview">
+        <div>
+          <div className="caption">Interactive demo · Sales CRM</div>
+          <h3>Pace CRM</h3>
+          <p>
+            See which clients need a call today. Open a sample proposal, mark it
+            won and watch the totals change. Try it without signing in.
+          </p>
+          <div className="actions">
+            <a
+              href="https://anamika-codes.github.io/pace-crm/"
+              className="btn small"
+            >
+              Try the CRM <ArrowUpRight />
+            </a>
+            <a href={repo + "pace-crm"} className="text">
+              Source code <ArrowUpRight />
+            </a>
+          </div>
+        </div>
+        <a
+          href="https://anamika-codes.github.io/pace-crm/"
+          aria-label="Open Pace CRM demo"
+        >
+          <img
+            src="./pace-crm.png"
+            alt="Pace sales dashboard and sample deals"
+            loading="lazy"
+          />
+        </a>
+      </article>
       <div className="projects">
         {projects.map(({ title, type, icon: Icon, url, text, tech, extra }) => (
           <article key={title}>

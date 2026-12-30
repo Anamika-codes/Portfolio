@@ -593,3 +593,27 @@ form span a {
     transition: none !important;
   }
 }
+.crm-preview {
+  display: grid;
+  grid-template-columns: 43% minmax(0, 1fr);
+  gap: 36px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+.crm-preview img {
+  width: 100%;
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  box-shadow: 0 8px 28px #161e3a12;
+}
+.crm-preview .actions {
+  gap: 16px;
+}
+@media (max-width: 850px) {
+  .crm-preview {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 26px;
+  }
+}
